@@ -1,17 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import Header from "./components/Header";
+import ProductList from "./components/ProductList";
+import products from "./data/products";
+import "./styles/styles.css";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      
-    </>
-  )
+    <div>
+      <Header />
+
+      <ProductList products={products} />
+    </div>
+  );
 }
 
-export default App
+export default App;
