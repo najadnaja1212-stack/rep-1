@@ -1,8 +1,17 @@
-function Header() {
+function Header({ cartCount, setCartOpen }) {
   return (
     <header className="header">
-      <h1>QuickCart</h1>
-      <p>Your simple shopping app</p>
+      <div>
+        <h1>QuickCart Product store</h1>
+        <p>Your simple shopping app</p>
+      </div>
+
+      <div
+        className="cart-icon"
+        onClick={() => setCartOpen(true)}
+      >
+        🛒 Cart ({cartCount})
+      </div>
     </header>
   );
 }
